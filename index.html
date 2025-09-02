@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual Completo: LGPD no Varejo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h2>Manual LGPD Varejo</h2>
+                <div class="user-profile">
+                    <select id="user-profile" class="form-control">
+                        <option value="operacional">Operacional</option>
+                        <option value="gestao">Gestão</option>
+                        <option value="alta-direcao">Alta Direção</option>
+                    </select>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active" data-section="home">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                    </svg>
+                    Início
+                </a></li>
+                <li><a href="#o-que-e-lgpd" class="nav-link" data-section="o-que-e-lgpd">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+                        <path d="M12 17h.01"/>
+                    </svg>
+                    O que é a LGPD
+                </a></li>
+                <li><a href="#conceitos-fundamentais" class="nav-link" data-section="conceitos-fundamentais">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
+                    Conceitos Fundamentais
+                </a></li>
+                <li><a href="#lgpd-varejo" class="nav-link" data-section="lgpd-varejo">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <path d="M16 10a4 4 0 0 1-8 0"/>
+                    </svg>
+                    LGPD no Varejo
+                </a></li>
+                <li><a href="#alta-gestao" class="nav-link" data-section="alta-gestao">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                    Para Alta Gestão
+                </a></li>
+                <li><a href="#bases-legais" class="nav-link" data-section="bases-legais">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                        <polyline points="14,2 14,8 20,8"/>
+                        <line x1="16" y1="13" x2="8" y2="13"/>
+                        <line x1="16" y1="17" x2="8" y2="17"/>
+                    </svg>
+                    Bases Legais na Prática
+                </a></li>
+                <li><a href="#direitos" class="nav-link" data-section="direitos">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="8.5" cy="7" r="4"/>
+                        <line x1="20" y1="8" x2="20" y2="14"/>
+                        <line x1="23" y1="11" x2="17" y2="11"/>
+                    </svg>
+                    Direitos dos Clientes
+                </a></li>
+                <li><a href="#dpo-governanca" class="nav-link" data-section="dpo-governanca">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1 1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                    </svg>
+                    DPO e Governança
+                </a></li>
+                <li><a href="#fidelidade" class="nav-link" data-section="fidelidade">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="4" width="20" height="16" rx="2"/>
+                        <path d="m22 7-10 5L2 7"/>
+                    </svg>
+                    Programas de Fidelidade
+                </a></li>
+                <li><a href="#fornecedores" class="nav-link" data-section="fornecedores">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="8" r="6"/>
+                        <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+                    </svg>
+                    Fornecedores e Parceiros
+                </a></li>
+                <li><a href="#seguranca" class="nav-link" data-section="seguranca">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                    Segurança e Incidentes
+                </a></li>
+                <li><a href="#conformidade" class="nav-link" data-section="conformidade">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                        <polyline points="22,4 12,14.01 9,11.01"/>
+                    </svg>
+                    Conformidade e Auditoria
+                </a></li>
+                <li><a href="#casos" class="nav-link" data-section="casos">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                    </svg>
+                    Casos Práticos
+                </a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Home Section -->
+            <section id="home-section" class="content-section active">
+                <!-- Nova ilustração principal amigável para o varejo -->
+                <div class="hero-image">
+                    <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/06808788-3561-489d-aedb-c413818a38b5.png" alt="Proteção de Dados no Varejo Brasileiro" class="section-image">
+                </div>
+
+                <div class="hero">
+                    <h1>Manual Completo: LGPD no Varejo</h1>
+                    <p>Guia completo e interativo para adequação à Lei Geral de Proteção de Dados no setor varejista</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <strong>15</strong>
+                            <span>Seções</span>
+                        </div>
+                        <div class="stat-item">
+                            <strong>4-6h</strong>
+                            <span>Tempo estimado</span>
+                        </div>
+                        <div class="stat-item">
+                            <strong>3</strong>
+                            <span>Perfis de usuário</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="card dashboard-card" data-section="o-que-e-lgpd">
+                        <div class="card__body">
+                            <h3>O que é a LGPD</h3>
+                            <p>Entenda a lei, sua importância e objetivos no Brasil</p>
+                            <div class="card-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 0%"></div>
+                                </div>
+                                <span>0% concluído</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card dashboard-card" data-section="conceitos-fundamentais">
+                        <div class="card__body">
+                            <h3>Conceitos Fundamentais</h3>
+                            <p>Dados pessoais, agentes de tratamento e princípios</p>
+                            <div class="card-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 0%"></div>
+                                </div>
+                                <span>0% concluído</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card dashboard-card" data-section="alta-gestao">
+                        <div class="card__body">
+                            <h3>Para Alta Gestão</h3>
+                            <p>Aspectos estratégicos, riscos e governança corporativa</p>
+                            <div class="card-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 0%"></div>
+                                </div>
+                                <span>0% concluído</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card dashboard-card" data-section="bases-legais">
+                        <div class="card__body">
+                            <h3>Bases Legais na Prática</h3>
+                            <p>Quando e como usar cada base legal no varejo</p>
+                            <div class="card-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 0%"></div>
+                                </div>
+                                <span>0% concluído</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card dashboard-card" data-section="direitos">
+                        <div class="card__body">
+                            <h3>Direitos dos Clientes</h3>
+                            <p>Como atender as solicitações dos titulares</p>
+                            <div class="card-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 0%"></div>
+                                </div>
+                                <span>0% concluído</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card dashboard-card" data-section="conformidade">
+                        <div class="card__body">
+                            <h3>Conformidade e Auditoria</h3>
+                            <p>Checklist e documentos para compliance</p>
+                            <div class="card-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 0%"></div>
+                                </div>
+                                <span>0% concluído</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- O que é a LGPD Section -->
+            <section id="o-que-e-lgpd-section" class="content-section">
+                <h1>O que é a LGPD</h1>
+                
+                <div class="intro-image">
+                    <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/c2405f79-caa9-467e-8a41-0c8150d45b38.png" alt="Conceito de proteção de dados LGPD" class="section-image">
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Definição</h3>
+                            <p>A Lei Geral de Proteção de Dados Pessoais (LGPD) é a legislação brasileira que regula o tratamento de dados pessoais por pessoas físicas e jurídicas, públicas e privadas.</p>
+                            <p>Baseada no GDPR europeu, a LGPD estabelece regras claras sobre como coletar, usar, compartilhar e armazenar dados pessoais no Brasil.</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Objetivos Principais</h3>
+                            <div id="objetivos-lgpd"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-container card">
+                    <div class="card__body">
+                        <h3>Timeline da LGPD</h3>
+                        <div id="timeline-lgpd" class="timeline-corrected"></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card__body">
+                        <h3>Por que a LGPD é Importante?</h3>
+                        <div id="beneficios-lgpd"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Conceitos Fundamentais Section -->
+            <section id="conceitos-fundamentais-section" class="content-section">
+                <h1>Conceitos Fundamentais</h1>
+                
+                <!-- Ilustração do fluxo de dados no varejo -->
+                <div class="intro-image">
+                    <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/5d29503c-29a3-459d-b1db-3743c173fe39.png" alt="Fluxo de dados pessoais no varejo brasileiro" class="section-image">
+                </div>
+                
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Tipos de Dados</h3>
+                            <div id="tipos-dados"></div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Agentes de Tratamento</h3>
+                            <!-- Ilustração dos agentes de tratamento -->
+                            <div class="concept-image">
+                                <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/a6e83c87-f06b-401b-ab62-93c9bf74086b.png" alt="Agentes de tratamento na LGPD" class="concept-img">
+                            </div>
+                            <div id="agentes-tratamento"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card__body">
+                        <h3>Princípios da LGPD</h3>
+                        <p>A LGPD estabelece 10 princípios fundamentais que devem nortear todo tratamento de dados:</p>
+                        <div id="principios-lgpd" class="principios-grid"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LGPD no Varejo Section -->
+            <section id="lgpd-varejo-section" class="content-section">
+                <h1>LGPD no Varejo</h1>
+                
+                <div class="retail-image">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1756744719/pplx_project_search_images/dbe45d6febf9ddb5184f2eeb32c38e5ad61e200e.png" alt="Sistema POS moderno para varejo" class="section-image">
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Características do Setor</h3>
+                            <ul>
+                                <li><strong>Alto volume de dados:</strong> Milhares de transações diárias</li>
+                                <li><strong>Diversidade de canais:</strong> Físico, online, mobile, telefone</li>
+                                <li><strong>Múltiplos pontos de coleta:</strong> PDV, cadastros, programas de fidelidade</li>
+                                <li><strong>Dados sensíveis:</strong> Compras podem revelar informações de saúde, religião</li>
+                                <li><strong>Compartilhamento frequente:</strong> Parceiros, fornecedores, operadoras</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Jornada do Cliente e Dados</h3>
+                            <div class="jornada-cliente">
+                                <div class="jornada-step">
+                                    <h5>1. Descoberta</h5>
+                                    <p>Cookies, IP, dados de navegação</p>
+                                </div>
+                                <div class="jornada-step">
+                                    <h5>2. Interesse</h5>
+                                    <p>E-mail para newsletter, preferências</p>
+                                </div>
+                                <div class="jornada-step">
+                                    <h5>3. Compra</h5>
+                                    <p>Dados pessoais, pagamento, entrega</p>
+                                </div>
+                                <div class="jornada-step">
+                                    <h5>4. Fidelização</h5>
+                                    <p>Programa de pontos, histórico, ofertas</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card__body">
+                        <h3>Principais Riscos no Varejo</h3>
+                        <div class="riscos-grid">
+                            <div class="risco-item status--error">
+                                <h5>Vazamento de dados</h5>
+                                <p>Exposição acidental de bases de clientes</p>
+                            </div>
+                            <div class="risco-item status--warning">
+                                <h5>Uso inadequado</h5>
+                                <p>Tratamento sem base legal adequada</p>
+                            </div>
+                            <div class="risco-item status--info">
+                                <h5>Compartilhamento irregular</h5>
+                                <p>Dados enviados a parceiros sem consentimento</p>
+                            </div>
+                            <div class="risco-item status--error">
+                                <h5>Retenção excessiva</h5>
+                                <p>Manter dados por tempo superior ao necessário</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Alta Gestão Section -->
+            <section id="alta-gestao-section" class="content-section">
+                <h1>Para Alta Gestão - Governança Estratégica</h1>
+                
+                <div class="executive-image">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1755202978/pplx_project_search_images/a6e1c503fc562f692027874c56eda8afe599a94a.png" alt="Reunião de diretoria executiva" class="section-image">
+                </div>
+
+                <div class="executive-summary card">
+                    <div class="card__body">
+                        <h3>Resumo Executivo</h3>
+                        <p>A LGPD representa um marco regulatório que impacta diretamente a estratégia de negócios, operações e governança corporativa. Esta seção apresenta os aspectos críticos que devem ser conhecidos e gerenciados pela alta liderança.</p>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Responsabilidades do Board</h3>
+                            <div id="responsabilidades-board"></div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Impactos na Continuidade de Negócios</h3>
+                            <div class="impactos-tabs">
+                                <div class="tab-buttons">
+                                    <button class="tab-btn active" data-tab="financeiros">Financeiros</button>
+                                    <button class="tab-btn" data-tab="operacionais">Operacionais</button>
+                                    <button class="tab-btn" data-tab="reputacionais">Reputacionais</button>
+                                </div>
+                                <div id="impactos-content" class="tab-content"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Perda de Contratos e Parcerias</h3>
+                            <div id="perda-contratos"></div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Vantagem Competitiva</h3>
+                            <div id="vantagem-competitiva"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card__body">
+                        <h3>KPIs de Conformidade</h3>
+                        <div id="kpis-conformidade" class="kpis-grid"></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card__body">
+                        <h3>Plano de Ação Estratégico</h3>
+                        <div class="action-plan">
+                            <div class="plan-phase">
+                                <h5>Fase 1 - Diagnóstico (30 dias)</h5>
+                                <ul>
+                                    <li>Mapeamento completo de dados</li>
+                                    <li>Avaliação de gaps de conformidade</li>
+                                    <li>Identificação de riscos críticos</li>
+                                </ul>
+                            </div>
+                            <div class="plan-phase">
+                                <h5>Fase 2 - Adequação (90 dias)</h5>
+                                <ul>
+                                    <li>Implementação de medidas técnicas</li>
+                                    <li>Adequação de processos</li>
+                                    <li>Treinamento de equipes</li>
+                                </ul>
+                            </div>
+                            <div class="plan-phase">
+                                <h5>Fase 3 - Monitoramento (contínuo)</h5>
+                                <ul>
+                                    <li>Acompanhamento de KPIs</li>
+                                    <li>Auditorias regulares</li>
+                                    <li>Melhoria contínua</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bases Legais Section -->
+            <section id="bases-legais-section" class="content-section">
+                <h1>Bases Legais na Prática</h1>
+                
+                <!-- Ilustração das bases legais corrigidas -->
+                <div class="intro-image">
+                    <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/a3465e82-fbb2-4179-a0d3-1459a3ee8a6f.png" alt="Bases legais da LGPD para tratamento de dados pessoais" class="section-image">
+                </div>
+
+                <div class="quiz-container card">
+                    <div class="card__body">
+                        <h3>Quiz: Qual Base Legal Usar?</h3>
+                        <div id="quiz-bases-legais">
+                            <div class="quiz-question">
+                                <p><strong>Situação:</strong> Cliente faz compra online e precisa informar endereço para entrega</p>
+                                <div class="quiz-options">
+                                    <label><input type="radio" name="q1" value="consentimento"> Consentimento</label>
+                                    <label><input type="radio" name="q1" value="contrato"> Execução de contrato</label>
+                                    <label><input type="radio" name="q1" value="legitimo"> Legítimo interesse</label>
+                                </div>
+                            </div>
+                            <button class="btn btn--primary" onclick="checkQuizAnswer()">Verificar Resposta</button>
+                            <div id="quiz-result" class="quiz-result"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ilustração do processo de consentimento -->
+                <div class="intro-image">
+                    <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/c97b5f4f-c4c5-4446-83ce-14cf8d342acf.png" alt="Processo correto de obtenção de consentimento na LGPD" class="section-image">
+                </div>
+
+                <h3>Dados Comuns - Art. 7º (10 bases legais)</h3>
+                <div id="bases-legais-comuns-grid" class="bases-grid"></div>
+
+                <h3>Dados Sensíveis - Art. 11º (8 bases legais)</h3>
+                <div id="bases-legais-sensiveis-grid" class="bases-grid"></div>
+            </section>
+
+            <!-- Direitos Section -->
+            <section id="direitos-section" class="content-section">
+                <h1>Direitos dos Clientes</h1>
+                
+                <!-- Ilustração dos direitos dos titulares -->
+                <div class="intro-image">
+                    <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/6065bc6a-7b44-4e6e-bc26-b15c1c665ac7.png" alt="Direitos dos titulares de dados pessoais na LGPD" class="section-image">
+                </div>
+                
+                <div class="direitos-calculator card">
+                    <div class="card__body">
+                        <h3>Calculadora de Prazos</h3>
+                        <select id="direito-select" class="form-control">
+                            <option value="">Selecione o direito solicitado</option>
+                            <option value="15">Confirmação (15 dias)</option>
+                            <option value="15">Acesso (15 dias)</option>
+                            <option value="15">Correção (15 dias)</option>
+                            <option value="15">Exclusão (15 dias)</option>
+                            <option value="0">Revogação (imediato)</option>
+                        </select>
+                        <input type="date" id="data-solicitacao" class="form-control" style="margin-top: var(--space-8);">
+                        <button class="btn btn--primary" onclick="calcularPrazo()" style="margin-top: var(--space-8);">Calcular Prazo</button>
+                        <div id="prazo-result" class="status" style="margin-top: var(--space-8); display: none;"></div>
+                    </div>
+                </div>
+
+                <h3>Todos os 8 Direitos Fundamentais dos Titulares</h3>
+                <div id="direitos-completos-grid" class="direitos-grid"></div>
+            </section>
+
+            <!-- DPO e Governança Section -->
+            <section id="dpo-governanca-section" class="content-section">
+                <h1>DPO e Governança</h1>
+                
+                <!-- Ilustração da estrutura de governança -->
+                <div class="intro-image">
+                    <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/37473553-3530-4823-bf51-03fb5b9af5c0.png" alt="Estrutura de governança em proteção de dados" class="section-image">
+                </div>
+                
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>DPO - Encarregado de Dados</h3>
+                            <p><strong>Quando é obrigatório no varejo:</strong></p>
+                            <ul>
+                                <li>Tratamento de dados em larga escala</li>
+                                <li>Dados sensíveis como atividade principal</li>
+                                <li>Determinação da ANPD</li>
+                            </ul>
+                            <h4>Responsabilidades:</h4>
+                            <ul id="dpo-funcoes"></ul>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>CPPD - Comitê de Proteção de Dados</h3>
+                            <p>Estrutura multidisciplinar para governança de dados:</p>
+                            <div id="cppd-estrutura"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Fidelidade Section -->
+            <section id="fidelidade-section" class="content-section">
+                <h1>Programas de Fidelidade e E-commerce</h1>
+                
+                <div class="loyalty-image">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1756744720/pplx_project_search_images/a5514b8b033ccc92feb47e52f2a40d18f894e277.png" alt="Cartão de fidelidade varejo" class="section-image">
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Dados Coletados</h3>
+                            <div id="fidelidade-dados"></div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Bases Legais Aplicáveis</h3>
+                            <div id="fidelidade-bases"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card__body">
+                        <h3>Cuidados Especiais</h3>
+                        <div id="fidelidade-cuidados"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Fornecedores Section -->
+            <section id="fornecedores-section" class="content-section">
+                <h1>Fornecedores e Parceiros</h1>
+                <div id="fornecedores-grid" class="fornecedores-grid"></div>
+            </section>
+
+            <!-- Segurança Section -->
+            <section id="seguranca-section" class="content-section">
+                <h1>Segurança e Incidentes</h1>
+                
+                <!-- Ilustração de medidas de segurança -->
+                <div class="intro-image">
+                    <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/0ed5319e-ada9-4725-b8f3-dcd29e9e91df.png" alt="Medidas de segurança técnicas e organizacionais para proteção de dados" class="section-image">
+                </div>
+
+                <!-- Ilustração de resposta a incidentes -->
+                <div class="intro-image">
+                    <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/4eda7c68-6d15-4a5e-8392-f2fdec2fafc0.png" alt="Processo de resposta a incidentes de segurança de dados" class="section-image">
+                </div>
+                
+                <div class="security-image">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1755461594/pplx_project_search_images/424c18e5b814db167237733ff52998730771b3ce.png" alt="Segurança em e-commerce" class="section-image">
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Tipos de Incidentes</h3>
+                            <div id="incidentes-tipos"></div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Prazos para Comunicação</h3>
+                            <div class="prazo-item">
+                                <strong>ANPD:</strong> 3 dias úteis do conhecimento
+                            </div>
+                            <div class="prazo-item">
+                                <strong>Clientes:</strong> 3 dias úteis (quando houver risco)
+                            </div>
+                            <div class="prazo-item">
+                                <strong>Informações complementares:</strong> Até 20 dias úteis
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card__body">
+                        <h3>Conteúdo da Comunicação</h3>
+                        <ul>
+                            <li>Descrição detalhada do incidente</li>
+                            <li>Categorias e número de titulares afetados</li>
+                            <li>Categorias e número de dados pessoais afetados</li>
+                            <li>Medidas de contenção adotadas</li>
+                            <li>Possíveis consequências do incidente</li>
+                            <li>Medidas para mitigar possíveis efeitos adversos</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Conformidade Section -->
+            <section id="conformidade-section" class="content-section">
+                <h1>Conformidade e Auditoria</h1>
+                
+                <div class="checklist-container card">
+                    <div class="card__body">
+                        <h3>Checklist de Implementação</h3>
+                        <div id="checklist-conformidade"></div>
+                        <div class="checklist-progress">
+                            <div class="progress-bar">
+                                <div id="checklist-progress-bar" class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <span id="checklist-percentage">0% concluído</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Documentos Obrigatórios</h3>
+                            <ul id="documentos-obrigatorios"></ul>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Registros de Atividades</h3>
+                            <p>Controladores devem manter registro das operações com dados pessoais:</p>
+                            <ul>
+                                <li>Finalidades específicas do tratamento</li>
+                                <li>Categorias de dados tratados</li>
+                                <li>Categorias de titulares</li>
+                                <li>Compartilhamento de dados</li>
+                                <li>Medidas de segurança técnicas e organizacionais</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Casos Section -->
+            <section id="casos-section" class="content-section">
+                <h1>Casos Práticos</h1>
+                <div id="casos-grid" class="casos-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
